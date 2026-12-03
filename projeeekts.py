@@ -66,17 +66,34 @@ class Vingrinajumi: #jauna klase
         def vingrinajuma_info(self):#izvada infromaciju par klasi
             print(f"Tika veikts: {self.vingrinajumi}, {self.atkartojumi} reizes, {self.svars} kg")
 
+
     
 apm1 = Apmekletajs("Imants", "Tučs", "6.b")
-apm1.info_print()
+#apm1.info_print()
 
 apm1=Apmekletajs()
 apm1.Kad()
 
 apm1.Ieteikumi()
 
-apm1 = Izdaritais("Kājas", "izklupieni ar hantelēm")
-apm1.izdarits_info()
+apm1I = Izdaritais("Kājas", "izklupieni ar hantelēm")
+#apm1I.izdarits_info()
 
-apm1 = Vingrinajumi("izklupieni ar hantelēm", 12, 10)
-apm1.vingrinajuma_info()
+apm1V = Vingrinajumi("izklupieni ar hantelēm", 12, 10)
+#apm1V.vingrinajuma_info()
+
+while True:
+    print("Ierakstiet: \nA-informācija par apmeklētāju, \nI-informācija par izdarīto,\nV-infromācija par izpildītiem vingrinājumiem, \nQ-Iziet")
+    print("_"*40)
+    izvele=input("Jūsu izvēle:").lower()
+    if izvele=="a":
+        apm1 = Apmekletajs("Imants", "Tučs", "6.b")
+        apm1.info_print()
+    elif izvele=="i":
+        apm1I.izdarits_info()
+    elif izvele=="v":
+        apm1V.vingrinajuma_info()
+    elif izvele=="q":
+        break
+    else:
+        print("Nepareizi ierakstīti dati")
